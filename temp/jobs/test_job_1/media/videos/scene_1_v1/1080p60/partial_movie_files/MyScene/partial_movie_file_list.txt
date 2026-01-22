@@ -1,0 +1,5 @@
+# This file is used internally by FFMPEG.
+file 'file:/manim/media/videos/scene_1_v1/1080p60/partial_movie_files/MyScene/1796002886_1956248047_223132457.mp4'
+file 'file:/manim/media/videos/scene_1_v1/1080p60/partial_movie_files/MyScene/3708961467_1646631290_4265321584.mp4'
+file 'file:/manim/media/videos/scene_1_v1/1080p60/partial_movie_files/MyScene/3708961467_2208317144_406341898.mp4'
+file 'file:/manim/media/videos/scene_1_v1/1080p60/partial_movie_files/MyScene/3708961467_514655003_621343956.mp4'

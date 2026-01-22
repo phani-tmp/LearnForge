@@ -1,0 +1,36 @@
+
+from manim import *
+import numpy as np
+import random
+import math
+
+# Optional imports (will work if installed)
+try:
+    from manim_physics import *
+except ImportError:
+    pass
+try:
+    from manim_ml.neural_network import NeuralNetwork, FeedForwardLayer
+except ImportError:
+    pass
+
+class MyScene(MovingCameraScene):
+    def construct(self):
+        # NO HEADER - Handled by UI
+        
+        # Main Content
+
+        
+        # Smart Duration Hold
+        # Calculates exactly how much time is left to match audio
+        current_time = self.renderer.time
+        audio_duration = 8.66
+        remaining_time = max(0, audio_duration - current_time)
+        
+        if remaining_time > 0:
+            self.wait(remaining_time)
+        
+        # Transition
+        self.play(
+            *[FadeOut(mob) for mob in self.mobjects]
+        )

@@ -1,0 +1,8 @@
+
+node_modules/
+media/
+temp/
+videos/
+.git/
+.DS_Store
+debug_output/
